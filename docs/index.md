@@ -1,4 +1,4 @@
-**Journalism Geo v1.0.29**
+**Journalism Geo v1.0.30**
 
 ***
 

@@ -1,4 +1,4 @@
-[**Journalism Geo v1.0.29**](../index.md)
+[**Journalism Geo v1.0.30**](../index.md)
 
 ***
 
@@ -8,7 +8,7 @@
 
 > **getGeoTiffDetails**(`path`): `Promise`\<\{ `bbox`: `number`[]; `bboxHeight`: `number`; `bboxWidth`: `number`; `image`: `GeoTIFFImage`; `pixelHeight`: `number`; `pixelWidth`: `number`; \}\>
 
-Defined in: [getGeoTiffDetails.ts:29](https://github.com/nshiab/journalism-geo/blob/v1.0.29/src/geo/getGeoTiffDetails.ts#L29)
+Defined in: [getGeoTiffDetails.ts:29](https://github.com/nshiab/journalism-geo/blob/v1.0.30/src/geo/getGeoTiffDetails.ts#L29)
 
 Extracts detailed information from a GeoTIFF file, which can then be used with the `getGeoTiffValues` function.
 The image reads pixels from disk on demand. Keep the source file at its original

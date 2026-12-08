@@ -1,8 +1,8 @@
-[**Journalism Geo v1.0.29**](index.md)
+[**Journalism Geo v1.0.30**](index.md)
 
 ***
 
-# Journalism Geo v1.0.29
+# Journalism Geo v1.0.30
 
 ## Geo
 

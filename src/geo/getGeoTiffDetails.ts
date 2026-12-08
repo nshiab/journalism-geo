@@ -1,7 +1,11 @@
-import { fromFile, type GeoTIFFImage } from "geotiff";
+import type { GeoTIFFImage } from "geotiff";
+import openGeoTiff from "./helpers/openGeoTiff.ts";
 
 /**
  * Extracts detailed information from a GeoTIFF file, which can then be used with the `getGeoTiffValues` function.
+ * The image reads pixels from disk on demand. Keep the source file at its original
+ * location and unchanged until you finish reading pixels.
+ *
  *
  * @example
  * ```ts
@@ -17,7 +21,7 @@ import { fromFile, type GeoTIFFImage } from "geotiff";
  * const value = await getGeoTiffValues(45.50, -73.57, geoTiffDetails)
  * console.log(value) // 255
  * ```
- * @param path - The absolute path to the GeoTIFF file.
+ * @param path - Path to the GeoTIFF file. Relative paths are resolved when called.
  * @returns A Promise that resolves to an object containing the GeoTIFF image, bounding box, pixel dimensions, and bounding box dimensions.
  *
  * @category Geo
@@ -30,7 +34,7 @@ export default async function getGeoTiffDetails(path: string): Promise<{
   bboxWidth: number;
   bboxHeight: number;
 }> {
-  const file = await fromFile(path);
+  const file = await openGeoTiff(path);
   const image = await file.getImage();
   const bbox = image.getBoundingBox();
   const pixelWidth = image.getWidth();

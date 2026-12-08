@@ -894,9 +894,11 @@ The closest item with distance added directly to the item.
 
 > **getGeoTiffDetails**(`path`): `Promise`\<\{ `bbox`: `number`[]; `bboxHeight`: `number`; `bboxWidth`: `number`; `image`: `GeoTIFFImage`; `pixelHeight`: `number`; `pixelWidth`: `number`; \}\>
 
-Defined in: [getGeoTiffDetails.ts:25](https://github.com/nshiab/journalism-geo/blob/v1.0.29/src/geo/getGeoTiffDetails.ts#L25)
+Defined in: [getGeoTiffDetails.ts:29](https://github.com/nshiab/journalism-geo/blob/v1.0.29/src/geo/getGeoTiffDetails.ts#L29)
 
 Extracts detailed information from a GeoTIFF file, which can then be used with the `getGeoTiffValues` function.
+The image reads pixels from disk on demand. Keep the source file at its original
+location and unchanged until you finish reading pixels.
 
 #### Parameters
 
@@ -904,7 +906,7 @@ Extracts detailed information from a GeoTIFF file, which can then be used with t
 
 `string`
 
-The absolute path to the GeoTIFF file.
+Path to the GeoTIFF file. Relative paths are resolved when called.
 
 #### Returns
 

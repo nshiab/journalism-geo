@@ -107,6 +107,8 @@ function densifyLine(line: Position[], maxSegmentLength: number): Position[] {
  * The `"orthographic"` projection exports borders in 3D on a sphere using `geoTo3D`.
  * Set `maxSegmentLength` to add extra vertices along long orthographic segments.
  *
+ * To run the example below, install the projection and winding helpers with `npm install d3-geo @nshiab/journalism-dataviz`.
+ *
  * When fitting a flat projection with `fitExtent`/`fitSize`, run the GeoJSON through `rewind` from `@nshiab/journalism-dataviz` first. Many data sources wind their polygons the wrong way for `d3-geo`, which makes the fit collapse to a near-zero scale and produces an empty-looking OBJ.
  *
  * @example

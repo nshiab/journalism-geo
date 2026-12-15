@@ -16,7 +16,7 @@ import {
   geoTransverseMercator,
 } from "d3-geo";
 import geoToBlender from "../../src/geo/geoToBlender.ts";
-import rewind from "../../src/geo/rewind.ts";
+import rewind from "./rewind.ts";
 import {
   type GeoJsonObject,
   type GeoJsonGeometry,

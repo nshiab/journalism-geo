@@ -1,5 +1,9 @@
 import { geoArea, geoContains } from "d3-geo";
-import type { GeoJsonGeometry, GeoJsonObject, Position } from "./helpers/blenderProjection.ts";
+import type {
+  GeoJsonGeometry,
+  GeoJsonObject,
+  Position,
+} from "../../src/geo/helpers/blenderProjection.ts";
 
 // Equivalent to the original d3 stream transform, retaining its spherical
 // winding rules and its two-dimensional, closed polygon output.

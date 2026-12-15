@@ -1,6 +1,6 @@
 import type { BigIntStats } from "node:fs";
 import { open, realpath, stat } from "node:fs/promises";
-import { GeoTIFF } from "geotiff";
+import type { GeoTIFF } from "geotiff";
 
 export default async function openGeoTiff(path: string): Promise<GeoTIFF> {
   const absolutePath = await realpath(path);
@@ -18,6 +18,7 @@ export default async function openGeoTiff(path: string): Promise<GeoTIFF> {
     }
   }
 
+  const { GeoTIFF } = await import("geotiff");
   return GeoTIFF.fromSource({
     fileSize: Number(original.size),
     async fetch(slices, signal) {

@@ -6,7 +6,7 @@ import { ok as assert, deepStrictEqual as assertEquals } from "node:assert/stric
 import { geoAlbersUsa, geoConicConformal, geoMercator } from "d3-geo";
 import geoToBlender from "../../src/geo/geoToBlender.ts";
 import geoToBlenderPoint from "../../src/geo/geoToBlenderPoint.ts";
-import rewind from "../../src/geo/rewind.ts";
+import rewind from "./rewind.ts";
 import {
   type GeoJsonObject,
   type GeoJsonGeometry,

@@ -7,6 +7,8 @@ import { projectFlatCoordinate } from "./helpers/blenderProjection.ts";
  * Flat projection functions are placed on Blender's X/Y plane with Z up and north toward positive Y.
  * The `"orthographic"` projection exports the coordinate in 3D on a sphere using `geoTo3D`.
  *
+ * To run the example below, install the projection and winding helpers with `npm install d3-geo @nshiab/journalism-dataviz`.
+ *
  * When fitting a flat projection with `fitExtent`/`fitSize`, run the GeoJSON through `rewind` from `@nshiab/journalism-dataviz` first. Many data sources wind their polygons the wrong way for `d3-geo`, which makes the fit collapse to a near-zero scale and places every point at nearly the same spot. Use the same fitted projection here as the one passed to `geoToBlender` so the point lines up with the borders.
  *
  * @example

@@ -27,8 +27,6 @@ import styledLayerDescriptor from "./geo/styledLayerDescriptor.ts";
 import getClosest from "./geo/getClosest.ts";
 import getGeoTiffDetails from "./geo/getGeoTiffDetails.ts";
 import getGeoTiffValues from "./geo/getGeoTiffValues.ts";
-// Exported from journalism-dataviz
-// import rewind from "./geo/rewind.ts";
 
 export {
   distance,
@@ -38,6 +36,5 @@ export {
   getClosest,
   getGeoTiffDetails,
   getGeoTiffValues,
-  // rewind,
   styledLayerDescriptor,
 };

@@ -1,4 +1,4 @@
-[**Journalism Geo v1.0.30**](../index.md)
+[**Journalism Geo v1.0.31**](../index.md)
 
 ***
 
@@ -8,7 +8,7 @@
 
 > **geoToBlender**(`geojsonPath`, `projection`, `outputPath`, `options?`): `Promise`\<`string`\>
 
-Defined in: [geoToBlender.ts:140](https://github.com/nshiab/journalism-geo/blob/v1.0.30/src/geo/geoToBlender.ts#L140)
+Defined in: [geoToBlender.ts:140](https://github.com/nshiab/journalism-geo/blob/v1.0.31/src/geo/geoToBlender.ts#L140)
 
 Converts GeoJSON borders into an OBJ file that can be imported in Blender.
 
